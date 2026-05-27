@@ -1,0 +1,167 @@
+VOC_CLASS_NAMES Visual Attributes
+
+•   aeroplane: elongated fuselage, a pair of wings, vertical and horizontal tail fins, usually with wheels, metallic or composite material surface.
+
+•   bicycle: two circular wheels, triangular frame, chain drive system, with handlebars, saddle, and pedals.
+
+•   bird: body covered in feathers, beak, a pair of wings, two clawed feet, usually has a tail.
+
+•   boat: hull floating on water, may have one or more masts and sails, or an engine with a propeller.
+
+•   bottle: cylindrical or curved container, a narrow neck, usually with a cap, transparent or opaque material.
+
+•   bus: large rectangular cabin, multiple square windows, multiple doors, often brightly colored.
+
+•   car: streamlined metal body with windows and doors, four circular wheels, has headlights and taillights.
+
+•   cat: furry body, triangular ears, long tail, whiskers, pupils shaped like vertical slits.
+
+•   chair: a flat seat surface, a vertical backrest, typically supported by four legs.
+
+•   cow: large body, patched coloration (e.g., black and white, brown and white), may have horns, drooping ears.
+
+•   diningtable: a large, flat rectangular or circular tabletop, supported by several legs.
+
+•   dog: furry body, diverse breeds, has a nose, ears, and tail, typically stands on four legs.
+
+•   horse: muscular body, long face, long mane and tail, four slender legs.
+
+•   motorbike: two aligned wheels, exposed engine and frame, has handlebars and a saddle.
+
+•   person: upright posture, has a head, torso, limbs, wears clothing, has facial features.
+
+•   pottedplant: green leaves or flowers, planted in a container (pot).
+
+•   sheep: body covered in thick, curly wool, often has horns and hooves.
+
+•   sofa: long, cushioned seat, with a backrest and armrests, can seat multiple people.
+
+•   train: a series of connected rectangular carriages, runs on tracks, may have a locomotive.
+
+•   tvmonitor: a thin rectangular screen, usually with a plastic or metal bezel, may be mounted on a stand.
+
+T2_CLASS_NAMES Visual Attributes
+
+•   truck: large rectangular cabin and a separate box-like cargo area, multiple large wheels.
+
+•   traffic light: vertically or horizontally mounted light box containing red, amber/yellow, and green circular lights.
+
+•   fire hydrant: short, column-like object with multiple outlet connections on top, usually red or yellow.
+
+•   stop sign: red octagonal sign with white "STOP" letters.
+
+•   parking meter: a pole standing by the roadside with a box on top containing a coin slot and display.
+
+•   bench: a long wooden or stone seat supported by structures at both ends.
+
+•   elephant: massive gray body, long trunk, large ears, white tusks.
+
+•   bear: large, powerful body, thick fur, rounded ears, short tail.
+
+•   zebra: horse-like body covered in distinctive black and white stripes.
+
+•   giraffe: extremely long neck and legs, body covered in brown patchy patterns.
+
+•   backpack: a square or cylindrical bag body connected by two shoulder straps, has zippers or buckles.
+
+•   umbrella: a circular canopy supported by ribs, connected to a long handle.
+
+•   handbag: a handheld, medium-sized bag, usually with handles and/or a shoulder strap, various styles.
+
+•   tie: a long, narrow piece of fabric worn around the neck and hanging down the chest, often patterned or solid colored.
+
+•   suitcase: a rigid rectangular case with a telescoping handle, wheels, and a carry handle.
+
+•   microwave: a box-shaped appliance with a front door featuring a transparent window and control panel.
+
+•   oven: a large, typically rectangular metal box with a front door that has a handle.
+
+•   toaster: a small rectangular machine with slots on top for bread slices and a lever on the front.
+
+•   sink: a ceramic or metal basin with a drain hole at the bottom and a faucet above.
+
+•   refrigerator: a tall, upright rectangular metal cabinet with one or two hinged doors.
+
+T3_CLASS_NAMES Visual Attributes
+
+•   frisbee: a flat plastic disc with a curved rim.
+
+•   skis: a pair of long, thin, flat boards with upturned fronts and smooth bottoms.
+
+•   snowboard: a wide, short board with both ends curved upwards.
+
+•   sports ball: a spherical object (e.g., soccer ball's hexagonal panels, basketball's pebbled texture).
+
+•   kite: a diamond or triangular shape made of lightweight material (e.g., plastic sheet) over a cross-shaped frame.
+
+•   baseball bat: a long cylindrical wooden or metal club, thicker at one end and tapering.
+
+•   baseball glove: a brown leather mitt with connected fingers and a deep pocket in the palm.
+
+•   skateboard: a board with curved-up ends (kicktails) mounted on two sets (four) of small wheels.
+
+•   surfboard: a long, flat board with a streamlined pointed nose and fins on the bottom.
+
+•   tennis racket: a large oval frame strung with a grid of crisscrossing strings, attached to a handle.
+
+•   banana: a long, curved yellow fruit with a peelable skin.
+
+•   apple: a roughly spherical fruit with smooth skin, colors include red, green, yellow.
+
+•   sandwich: two slices of bread with visible fillings between them (e.g., meat, vegetables, cheese).
+
+•   orange: a round fruit with a dimpled, orange-colored rind.
+
+•   broccoli: a crown-shaped structure composed of many small, green, granular florets.
+
+•   carrot: a long, conical, orange-colored root vegetable.
+
+•   hot dog: a long cylindrical sausage placed inside a longitudinally sliced bun.
+
+•   pizza: a circular flatbread topped with melted cheese and other visible toppings.
+
+•   donut: a ring-shaped piece of fried dough, often coated with icing or sprinkles.
+
+•   cake: a soft, sponge-like object composed of one or more stacked layers, often covered in frosting or icing.
+
+T4_CLASS_NAMES Visual Attributes
+
+•   bed: a large rectangular frame topped with a mattress, sheets, and pillows.
+
+•   toilet: a white ceramic bowl with a tank and a seat lid.
+
+•   laptop: a flat rectangular screen connected via a hinge to a base containing a keyboard.
+
+•   mouse: an ergonomic, palm-sized object with buttons on top and an optical sensor on the bottom.
+
+•   remote: an elongated, handheld plastic device with many buttons on its surface.
+
+•   keyboard: a flat rectangular board populated with many square keys (letters, numbers).
+
+•   cell phone: a thin, palm-sized rectangular device with a screen dominating the front.
+
+•   book: a stack of paper with text/images, bound between a front and back cover.
+
+•   clock: a circular or square face with numbers and hands (or a digital display).
+
+•   vase: a container for holding cut flowers, typically with a narrow neck and a wider body.
+
+•   scissors: two crossed metal blades joined by a pivot, with finger rings at the ends.
+
+•   teddy bear: a stuffed toy shaped like a bear, made of soft material, with button eyes.
+
+•   hair drier: a handheld device with a long barrel for airflow and a handle.
+
+•   toothbrush: an elongated handle with a cluster of bristles at one end.
+
+•   wine glass: a stemware consisting of a bowl, a slender stem, and a circular base.
+
+•   cup: a cylindrical container with sides and a bottom, usually with a handle.
+
+•   fork: a handle ending in several slender, pointed tines.
+
+•   knife: a handle attached to a sharp, elongated metal blade.
+
+•   spoon: a handle attached to an oval-shaped, concave bowl.
+
+•   bowl: a round, open container whose depth is greater than its width.

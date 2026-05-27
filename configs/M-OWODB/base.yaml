@@ -1,0 +1,65 @@
+MODEL:
+  META_ARCHITECTURE: "RandBox"
+  WEIGHTS: "detectron2://ImageNetPretrained/torchvision/R-50.pkl"
+  PIXEL_MEAN: [123.675, 116.280, 103.530]
+  PIXEL_STD: [58.395, 57.120, 57.375]
+  BACKBONE:
+    # Detectron2 ResNet-FPN for detection + extra CLIP visual backbone outputs
+    NAME: "build_resnet_fpn_with_clip_backbone"
+  CLIP_BACKBONE:
+    ENABLED: True
+  OV_TEXTQUERY:
+    ENABLED: True
+    TEXT_LEN: 15
+  RESNETS:
+    OUT_FEATURES: ["res3", "res4", "res5"]
+  FPN:
+    IN_FEATURES: ["res3", "res4", "res5"]
+    RETURN_BOTTOM_UP: True
+  # Known-objects IoU exponent for loss (can override at runtime via MODEL.LOSS_KNOWN_IOUS)
+  LOSS_KNOWN_IOUS: 1.0
+  # IoU threshold to filter SAM boxes that heavily overlap GT boxes (sam_gt_filter_iou)
+  SAM_GT_FILTER_IOU: 0.5
+  # Whether to use text-based similarity for unknown (uk_sim)
+  UK_SIM: True
+  # NC branch: use similarity-based query reweighting in loss_nc_labels (ow_gt_iou / max_prob / attr_soft_sim)
+  USE_SIM_FOR_NC_LABEL: False
+  # RCNN head (disentangled==2): enable reg cross-attention augmentation for objectness
+  REG_AUG: True
+  ROI_HEADS:
+    IN_FEATURES: ["p3", "p4", "p5"]
+  ROI_BOX_HEAD:
+    POOLER_TYPE: "ROIAlignV2"
+    POOLER_RESOLUTION: 7
+    POOLER_SAMPLING_RATIO: 2
+SOLVER:
+  IMS_PER_BATCH: 16
+  BASE_LR: 0.000025
+  STEPS: (60000, 80000)
+  MAX_ITER: 90000
+  WARMUP_FACTOR: 0.01
+  WARMUP_ITERS: 1000
+  WEIGHT_DECAY: 0.0001
+  OPTIMIZER: "ADAMW"
+  BACKBONE_MULTIPLIER: 1.0  # keep same with BASE_LR.
+  CLIP_GRADIENTS:
+    ENABLED: True
+    CLIP_TYPE: "full_model"
+    CLIP_VALUE: 1.0
+    NORM_TYPE: 2.0
+SEED: 40244023
+INPUT:
+  MIN_SIZE_TRAIN: (480, 512, 544, 576, 608, 640, 672, 704, 736, 768, 800)
+  CROP:
+    ENABLED: False
+    TYPE: "absolute_range"
+    SIZE: (384, 600)
+  FORMAT: "RGB"
+TEST:
+  EVAL_PERIOD: 7330
+  MASK: 1
+DATALOADER:
+  FILTER_EMPTY_ANNOTATIONS: False
+  NUM_WORKERS: 0
+VERSION: 2
+OUTPUT_DIR: "output/M-OWODB/"

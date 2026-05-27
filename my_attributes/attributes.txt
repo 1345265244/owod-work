@@ -1,0 +1,20 @@
+1. Color (颜色)
+Attributes: White, black, grey, silver, red, blue, green, yellow, brown, orange, metallic, transparent, clear, wood tones, leather tones, multi-colored, spotted, striped, tabby, calico, varying skin tones, varied clothing colors, neon colors, pastel shades.
+2. Shape (形状)
+Attributes: Rectangular, cylindrical, elongated, streamlined, circular, oval, flat, curved, pointed, box-like, diamond-shaped, triangular, T-shaped, V-shaped, L-shaped, spherical, round, bulky, narrow, wide, thin profile, angular, organic curves, symmetrical, asymmetrical, tapered.
+3. Texture (纹理)
+Attributes: Smooth, rough, glossy, matte, metallic, wooden, fabric, leathery, plastic, rubbery, glassy, feathery, fluffy, furry, soft, hard, patterned, ribbed, grooved, polished, woven, scaly, grainy, veined (leaves/marble), seamless.
+4. Size (尺寸 - 视觉尺度)
+Attributes: Large object, medium object, small object, very large, variable scale, tiny, human-sized, handheld, tall and thin, wide and flat, long and narrow, compact, bulky, elongated, miniature, life-sized.
+5. Context (上下文 - 场景关联)
+Attributes: Indoor, outdoor, urban, rural, on-road, off-road, airborne, waterborne, stationary, moving, grouped (flock/crowd), isolated, occluded (partially hidden), cluttered background, clean background, staged (indoor setting), candid (wild setting).
+6. Features (特征 - 部件与细节)
+Attributes: Wheels, legs, wings, windows, doors, handlebars, screens, headlights, taillights, engine, sails, propellers, handle, seat, backrest, table top, frame, glass surface, label, cap, lid, facial features (eyes/nose/mouth), ears, tail, foliage, flowers, pot, windshield, mirror.
+7. Appearance (外观 - 整体印象)
+Attributes: Aerodynamic, mechanical, organic, synthetic, plush, rigid, sleek, boxy, rustic, modern, vintage, cute, majestic, functional, decorative, industrial, domestic, athletic, elegant, rugged.
+8. Behavior (行为/状态)
+Attributes: Standing, sitting, lying down, walking, running, flying, swimming, driving, riding, grazing, perching, parked, idling, stationary, moving, interacting, holding, carrying, displaying (screen), growing.
+9. Environment (环境 - 典型地点)
+Attributes: Sky, road, street, highway, railway, water, ocean, river, grass, field, pasture, farm, forest, garden, park, home, living room, bedroom, kitchen, office, dining room, bathroom, airport, station, garage, sidewalk.
+10. Material (材料)
+Attributes: Metal, steel, aluminum, wood, plastic, glass, rubber, fabric, leather, ceramic, carbon fiber, concrete, organic tissue, fur, feathers, skin, hair, stone, paper, cardboard, foam.

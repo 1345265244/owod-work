@@ -1,0 +1,167 @@
+VOC_CLASS_NAMES Visual Attributes
+
+•   aeroplane: Elongated fuselage; a pair of wings; vertical and horizontal tail fins; usually with visible wheels.
+
+•   bicycle: Two circular wheels; triangular frame structure; handlebars; a saddle; pedals.
+
+•   bird: Body covered in feathers; a beak; a pair of wings; two clawed feet; a visible tail.
+
+•   boat: Hull floating on water; may have masts and sails; or an engine with a propeller.
+
+•   bottle: Cylindrical or curved container; a narrow neck; usually with a cap.
+
+•   bus: Large rectangular cabin; multiple square windows; multiple doors.
+
+•   car: Streamlined body; windows and doors; four circular wheels; headlights and taillights.
+
+•   cat: Furry body; triangular ears; long tail; whiskers; vertical slit pupils.
+
+•   chair: A flat seat surface; a vertical backrest; typically supported by legs.
+
+•   cow: Large body; patched coloration; may have horns; drooping ears.
+
+•   diningtable: Large, flat rectangular or circular tabletop; supported by legs.
+
+•   dog: Furry body; a nose, ears, and tail; stands on four legs.
+
+•   horse: Muscular body; long face; long mane and tail; four slender legs.
+
+•   motorbike: Two aligned wheels; exposed engine and frame; handlebars; a saddle.
+
+•   person: Upright posture; a head, torso, and limbs; wears clothing; has facial features.
+
+•   pottedplant: Green leaves or flowers; planted in a container.
+
+•   sheep: Body covered in thick, curly wool; often has horns and hooves.
+
+•   sofa: Long, cushioned seat; a backrest; armrests.
+
+•   train: A series of connected rectangular carriages; runs on tracks; may have a locomotive.
+
+•   tvmonitor: Thin rectangular screen; a bezel; may be mounted on a stand.
+
+T2_CLASS_NAMES Visual Attributes
+
+•   truck: Large rectangular cabin; separate box-like cargo area; multiple large wheels.
+
+•   traffic light: Vertically or horizontally mounted light box; red, amber/yellow, and green circular lights.
+
+•   fire hydrant: Short, column-like object; multiple outlet connections on top.
+
+•   stop sign: Red octagonal sign; white "STOP" letters.
+
+•   parking meter: A pole; a box on top with a coin slot and display.
+
+•   bench: Long seat; supported by structures at both ends.
+
+•   elephant: Massive gray body; long trunk; large ears; white tusks.
+
+•   bear: Large, powerful body; thick fur; rounded ears; short tail.
+
+•   zebra: Horse-like body; distinctive black and white stripes.
+
+•   giraffe: Extremely long neck and legs; body covered in brown patchy patterns.
+
+•   backpack: Square or cylindrical bag body; two shoulder straps; has closures.
+
+•   umbrella: Circular canopy supported by ribs; a long handle.
+
+•   handbag: Handheld, medium-sized bag; handles and/or a shoulder strap.
+
+•   tie: Long, narrow piece of fabric; worn around the neck and hanging down.
+
+•   suitcase: Rigid rectangular case; telescoping handle; wheels; a carry handle.
+
+•   microwave: Box-shaped appliance; front door with transparent window and control panel.
+
+•   oven: Large, rectangular metal box; front door with a handle.
+
+•   toaster: Small rectangular machine; slots on top; a lever on the front.
+
+•   sink: A basin; a drain hole; a faucet above.
+
+•   refrigerator: Tall, upright rectangular cabinet; one or two hinged doors.
+
+T3_CLASS_NAMES Visual Attributes
+
+•   frisbee: Flat plastic disc; curved rim.
+
+•   skis: Pair of long, thin, flat boards; upturned fronts.
+
+•   snowboard: Wide, short board; both ends curved upwards.
+
+•   sports ball: Spherical object; may have panel patterns or textured surface.
+
+•   kite: Diamond or triangular shape; lightweight material over a frame.
+
+•   baseball bat: Long cylindrical club; thicker at one end and tapering.
+
+•   baseball glove: Leather mitt; connected fingers; deep pocket.
+
+•   skateboard: A board; curved-up ends; mounted on two sets of small wheels.
+
+•   surfboard: Long, flat board; pointed nose; fins on the bottom.
+
+•   tennis racket: Large oval frame; strung with a grid of strings; a handle.
+
+•   banana: Long, curved yellow fruit.
+
+•   apple: Roughly spherical fruit; smooth skin.
+
+•   sandwich: Two slices of bread; visible fillings between them.
+
+•   orange: Round fruit; dimpled, orange-colored rind.
+
+•   broccoli: Crown-shaped structure; composed of many small, green florets.
+
+•   carrot: Long, conical, orange-colored root vegetable.
+
+•   hot dog: Long cylindrical sausage; placed inside a sliced bun.
+
+•   pizza: Circular flatbread; topped with melted cheese and other toppings.
+
+•   donut: Ring-shaped piece of fried dough; often coated with icing or sprinkles.
+
+•   cake: Soft, sponge-like object; composed of stacked layers; often covered in frosting.
+
+T4_CLASS_NAMES Visual Attributes
+
+•   bed: Large rectangular frame; topped with a mattress, sheets, and pillows.
+
+•   toilet: White ceramic bowl; a tank; a seat lid.
+
+•   laptop: Flat rectangular screen; connected via a hinge to a base with a keyboard.
+
+•   mouse: Ergonomic, palm-sized object; buttons on top; an optical sensor on the bottom.
+
+•   remote: Elongated, handheld plastic device; many buttons on its surface.
+
+•   keyboard: Flat rectangular board; populated with many square keys.
+
+•   cell phone: Thin, palm-sized rectangular device; a screen dominating the front.
+
+•   book: A stack of paper with text/images; bound between a front and back cover.
+
+•   clock: A circular or square face with numbers and hands; or a digital display.
+
+•   vase: Container for holding cut flowers; typically with a narrow neck and wider body.
+
+•   scissors: Two crossed metal blades joined by a pivot; finger rings at the ends.
+
+•   teddy bear: Stuffed toy shaped like a bear; soft material; button eyes.
+
+•   hair drier: Handheld device; a long barrel for airflow; a handle.
+
+•   toothbrush: Elongated handle; a cluster of bristles at one end.
+
+•   wine glass: Stemware consisting of a bowl; a slender stem; a circular base.
+
+•   cup: Cylindrical container; may have a handle.
+
+•   fork: A handle; ending in several slender, pointed tines.
+
+•   knife: A handle; attached to a sharp, elongated metal blade.
+
+•   spoon: A handle; attached to an oval-shaped, concave bowl.
+
+•   bowl: A round, open container; depth is greater than width.

@@ -1,0 +1,54 @@
+# Model weights & checkpoints
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+region_prompts_weights/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.so
+
+# Training / experiment outputs
+output/
+outputs/
+wandb/
+tensorboard/
+*.log
+is_unk_sum_logs/
+
+# Large non-source artifacts
+*.pdf
+*.csv
+clip_text_debug.jsonl
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local env / secrets
+.env
+.env.*
+*.pem
+
+# Dataset media (keep split lists under datasets/ImageSets)
+datasets/JPEGImages/
+datasets/Annotations/
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png
+datasets/**/*.xml

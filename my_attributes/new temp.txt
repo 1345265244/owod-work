@@ -1,0 +1,43 @@
+以下是针对十个视觉-语义属性类别整理的 CLIP-Friendly 英文模板列表。
+为了确保兼容性和性能，每个属性类别提供了 2-3 个不同的模板变体，建议在代码中使用时对这些模板的嵌入向量取平均值，类似于 CLIP 官方的 Prompt Ensemble 策略。
+其中 [ATTRIBUTE] 为属性词汇的占位符。
+1. Color (颜色)
+a photo of a [ATTRIBUTE] object.
+a [ATTRIBUTE] object.
+an object that is [ATTRIBUTE] in color.
+2. Shape (形状)
+a photo of a [ATTRIBUTE] object.
+a [ATTRIBUTE]-shaped object.
+an object with a [ATTRIBUTE] shape.
+3. Texture (纹理)
+a photo of a [ATTRIBUTE] object.
+an object with a [ATTRIBUTE] texture.
+a [ATTRIBUTE]-textured object.
+4. Size (尺寸)
+a photo of a [ATTRIBUTE] object.
+a [ATTRIBUTE]-sized object.
+an object of [ATTRIBUTE] scale.
+5. Context (上下文)
+a photo of an object in a [ATTRIBUTE] setting.
+an object in a [ATTRIBUTE] context.
+a photo taken in a [ATTRIBUTE] environment.
+6. Features (特征/部件)
+a photo of an object with [ATTRIBUTE].
+an object that has [ATTRIBUTE].
+an object equipped with [ATTRIBUTE].
+7. Appearance (外观)
+a photo of a [ATTRIBUTE] object.
+a [ATTRIBUTE]-looking object.
+an object that looks [ATTRIBUTE].
+8. Behavior (行为/状态)
+a photo of an object that is [ATTRIBUTE].
+a [ATTRIBUTE] object.
+an object [ATTRIBUTE].
+9. Environment (环境)
+a photo of an object in the [ATTRIBUTE].
+a photo of an object on the [ATTRIBUTE].
+an object situated in the [ATTRIBUTE].
+10. Material (材料)
+a photo of an object made of [ATTRIBUTE].
+a [ATTRIBUTE] object.
+an object composed of [ATTRIBUTE].
